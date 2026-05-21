@@ -1,0 +1,36 @@
+@ComputerStore.Api_HostAddress = http://localhost:5237
+
+### Import stock
+POST {{ComputerStore.Api_HostAddress}}/api/stock/import
+Content-Type: application/json
+
+[
+  {
+    "name": "Intel's Core i9-9900K",
+    "categories": ["CPU"],
+    "price": 475.99,
+    "quantity": 2
+  },
+  {
+    "name": "Razer BlackWidow Keyboard",
+    "categories": ["Keyboard", "Periphery"],
+    "price": 89.99,
+    "quantity": 10
+  }
+]
+
+### Get products
+GET {{ComputerStore.Api_HostAddress}}/api/products
+
+### Calculate discount
+POST {{ComputerStore.Api_HostAddress}}/api/discounts/calculate
+Content-Type: application/json
+
+{
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 2
+    }
+  ]
+}

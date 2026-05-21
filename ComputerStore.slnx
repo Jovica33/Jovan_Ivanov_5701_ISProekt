@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ComputerStore.Api/ComputerStore.Api.csproj" />
+  <Project Path="ComputerStore.Application/ComputerStore.Application.csproj" />
+  <Project Path="ComputerStore.Domain/ComputerStore.Domain.csproj" />
+  <Project Path="ComputerStore.Infrastructure/ComputerStore.Infrastructure.csproj" />
+  <Project Path="ComputerStore.IntegrationTests/ComputerStore.IntegrationTests.csproj" />
+  <Project Path="ComputerStore.Tests/ComputerStore.Tests.csproj" />
+</Solution>
